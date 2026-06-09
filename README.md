@@ -102,7 +102,7 @@ Dynamic filtering updates the featured section instantly.
 
 Clone the repository:
 
-git clone https://github.com/Abdul2109/BookingHub.git
+git clone https://github.com/AbdulRazak-dev/BookingHub.git
 
 
 Open the project in Xcode
